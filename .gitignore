@@ -1,0 +1,24 @@
+# secrets: only templates are committed
+.env
+.env.*
+!.env.template
+!.env.prod.template
+
+.venv/
+.idea/
+.claude/
+CLAUDE.md
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+storage/
+
+# tooling, logs, local artefacts
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+*.log
+.vscode/

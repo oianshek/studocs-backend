@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv
+.idea
+.git
+.claude
+CLAUDE.md
+__pycache__
+*.pyc
+.DS_Store
+storage
